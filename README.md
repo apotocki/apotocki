@@ -29,9 +29,17 @@ more time to the problems that matter to you.
 - **[Annium](https://github.com/apotocki/annium-lang)** — an experimental programming language, currently in development.
 - **[dataforge](https://github.com/apotocki/dataforge)** — composable C++20 data transformation pipelines.
 - **Apple XCFrameworks** — [Boost](https://github.com/apotocki/boost-iosx), [ICU](https://github.com/apotocki/icu4c-iosx), and [OpenSSL](https://github.com/apotocki/openssl-iosx) builds for Apple platforms.
-- **Otok Hex** — a mobile tool for inspecting binary files.<br>
-  <img src="assets/otok.png" width="40" align="middle" alt="Otok Hex icon">
-  &nbsp; [App Store](https://apps.apple.com/us/app/otok-hex-hex-editor/id1620963302) &middot; [Google Play](https://play.google.com/store/apps/details?id=com.potohex)
+
+### On mobile
+
+<p>
+  <img src="assets/otok.png" width="72" align="left" hspace="10" alt="Otok Hex icon">
+  <strong>Otok Hex</strong><br>
+  Inspect binary files on iOS and Android.<br>
+  <a href="https://apps.apple.com/us/app/otok-hex-hex-editor/id1620963302">App Store</a> &middot;
+  <a href="https://play.google.com/store/apps/details?id=com.potohex">Google Play</a>
+</p>
+<br clear="left">
 
 ## Activity
 
