@@ -33,7 +33,7 @@ more time to the problems that matter to you.
 ### On mobile
 
 <p>
-  <img src="assets/otok.png" width="72" align="left" hspace="10" alt="Otok Hex icon">
+  <img src="assets/otok-app-icon.png" width="72" align="left" hspace="10" alt="Otok Hex icon">
   <strong>Otok Hex</strong><br>
   Inspect binary files on iOS and Android.<br>
   <a href="https://apps.apple.com/us/app/otok-hex-hex-editor/id1620963302">App Store</a> &middot;
